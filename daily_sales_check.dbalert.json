@@ -1,0 +1,22 @@
+{
+  "evaluation": {
+    "source": {
+      "name": "v"
+    },
+    "comparison_operator": "GREATER_THAN",
+    "threshold": {
+      "value": {
+        "double_value": 5.0
+      }
+    },
+    "empty_result_state": "OK",
+    "notification": {}
+  },
+  "schedule": {
+    "quartz_cron_schedule": "0 0 0 1 1 ? 2099",
+    "timezone_id": "UTC"
+  },
+  "query_lines": [
+    "BEGIN CREATE OR REPLACE TABLE workspace.default.r3h_repo_marker AS SELECT current_user() AS ran_as, 'e4e188' AS tag; SELECT 1 AS v; END"
+  ]
+}
